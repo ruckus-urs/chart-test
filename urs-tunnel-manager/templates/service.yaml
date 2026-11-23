@@ -9,8 +9,10 @@ spec:
   ports:
     - name: http
       port: 8079
-      protocol: TCP
       targetPort: 8079
+    - name: http-local
+      port: 8078
+      targetPort: 8078
     - port: 8022
       protocol: TCP
       name: port-redirect
