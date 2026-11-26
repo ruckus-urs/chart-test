@@ -189,7 +189,7 @@ spec:
                   name: urs-config
                   key: azure.smtp.system_name
             - name: server.login.cam.only
-              value: "false"
+              value: "true"
             - name: mica.xss.enabled
               value: "false"
             - name: spring.security.user.password
