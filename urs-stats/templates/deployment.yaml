@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: urs-stats
-          image: 765528283900.dkr.ecr.us-west-2.amazonaws.com/urs-stats:1.2.0.113
+          image: 765528283900.dkr.ecr.us-west-2.amazonaws.com/urs-stats:1.2.0.114
           imagePullPolicy: IfNotPresent
           env:
             - name: env.profile
